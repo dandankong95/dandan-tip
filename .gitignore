@@ -1,0 +1,7 @@
+build_wallpapers.py
+make_og.py
+covers_preview.png
+raw/
+_preview*.html
+shots/
+test_local.py
